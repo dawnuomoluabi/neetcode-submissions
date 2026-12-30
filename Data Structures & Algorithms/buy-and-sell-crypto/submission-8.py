@@ -1,0 +1,12 @@
+class Solution:
+    def maxProfit(self, prices: List[int]) -> int:
+        n = len(prices)
+        if n <= 1:
+            return 0
+        profit = 0
+        minBuy = prices[0]
+        for currPrice in prices[1:]:
+            currProfit = currPrice - minBuy
+            minBuy = min(currPrice, minBuy)
+            profit = max(currProfit, profit)
+        return profit
