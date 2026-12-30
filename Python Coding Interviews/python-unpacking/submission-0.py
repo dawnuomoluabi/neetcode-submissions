@@ -8,7 +8,7 @@ def sum_3_integers(triplet: List[int]) -> int:
 
 def compute_volume(box_dimensions: Tuple[int, int, int]) -> int:
     w, h, d = box_dimensions
-    return w * h *d
+    return w * h * d
   
 
 # do not modify below this line
